@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fevereiro · Camila Faé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#F3EEE8;--texto:#0B0B0B;--destaque:#5B1E2A;--cartao:#FFFFFF}
+*{box-sizing:border-box;margin:0}
+body{background:var(--fundo);color:var(--texto);font-family:'DM Sans',system-ui,sans-serif;
+  font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+main{max-width:560px;margin:0 auto;padding:40px 16px 80px}
+.topo h1{font-size:44px;line-height:.95;font-weight:700;letter-spacing:-.02em}
+.topo .sub{margin-top:14px;opacity:.75}
+.topo .lanc{margin-top:24px;font-size:20px;font-weight:500}
+.topo .lanc b{font-weight:700}
+.progresso{margin-top:20px;font-size:14px;opacity:.7}
+.fase{margin:56px 0 16px;font-size:28px;font-weight:700;letter-spacing:-.01em}
+.post{background:var(--cartao);color:#111;border-radius:6px;padding:22px 18px;margin-bottom:18px}
+.post header{display:flex;align-items:baseline;gap:12px}
+.num{font-size:30px;font-weight:700;line-height:1}
+.quando{flex:1;font-size:15px}
+.formato{font-size:13px;font-weight:500;opacity:.6}
+.post h3{margin-top:12px;font-size:20px;line-height:1.25;font-weight:700}
+.notas{margin-top:8px;font-size:14px;opacity:.7}
+.galeria{margin-top:16px;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory}
+.galeria figure{flex:0 0 100%;scroll-snap-align:start;position:relative}
+.galeria.varias figure{flex-basis:86%}
+.galeria img,.galeria video{width:100%;display:block;border-radius:4px;background:#eee}
+.baixar{position:absolute;right:10px;bottom:10px;background:#111;color:#fff;font-size:13px;
+  font-weight:500;padding:8px 14px;border-radius:4px;text-decoration:none}
+.dica{margin-top:6px;font-size:13px;opacity:.6}
+.legenda{margin-top:18px}
+.rot{font-size:13px;font-weight:700;margin-bottom:6px}
+pre{white-space:pre-wrap;font-family:inherit;font-size:15px;background:#f4f4f2;padding:14px;border-radius:4px}
+.copiar{margin-top:10px;width:100%;padding:14px;border:0;border-radius:4px;background:var(--destaque);
+  color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.copiar.ok{background:#2f6b3f}
+.feito{display:flex;gap:10px;align-items:center;margin-top:18px;font-size:15px}
+.feito input{width:22px;height:22px;accent-color:var(--destaque)}
+.post.pronto{opacity:.55}
+footer{margin-top:48px;font-size:13px;opacity:.6;text-align:center}
+.feedprev{max-width:430px;margin:8px 0 40px;background:#fff;border-radius:14px;padding:14px 0 0;box-shadow:0 10px 30px rgba(0,0,0,.08);overflow:hidden}
+.fp-top{display:flex;flex-direction:column;gap:2px;padding:0 16px 12px;font-size:15px}.fp-top span{font-size:12px;opacity:.6}
+.fp-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}.fp-grade img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+</style></head><body><main>
+<section class="topo">
+  <h1>Fevereiro<br>Camila Faé</h1>
+  <p class="sub">@camilaafae · 12 publicações na ordem certa. Em cada uma: toque em Baixar e escolha "Salvar vídeo" ou "Salvar imagem", copie a legenda e programe no Instagram no dia e horário indicados.</p>
+  <p class="lanc">Começa em: <b>seg 01.fev</b></p>
+  <p class="progresso" id="progresso"></p>
+</section>
+<h2 class="fase">Como fica o feed</h2>
+<div class="feedprev"><div class="fp-top"><b>camilaafae</b><span>dezembro, do mais novo ao mais antigo</span></div>
+<div class="fp-grade"><img src="artes/feed/10-sustentacao-seg-22-fev-2.jpg?v=1796883077?v=1796883076" alt="" loading="lazy"><img src="artes/feed/04-sustentacao-seg-08-fev-2.jpg?v=1796883077?v=1796883076" alt="" loading="lazy"></div></div>
+<h2 class="fase">Conteúdos</h2>
+<article class="post" id="p1">
+  <header>
+    <span class="num">01</span>
+    <div class="quando"><strong>seg 01.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Quatro dias, quatro looks</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg1">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg1">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="1"> Programado no Instagram</label>
+</article>
+<article class="post" id="p2">
+  <header>
+    <span class="num">02</span>
+    <div class="quando"><strong>qua 03.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>A mala do Carnaval com cinco peças</h3>
+  <p class="notas">Capa a caminho.</p>
+  <div class="galeria"><figure><video src="artes/02-sustentacao-qua-03-fev-1.mp4?v=1796883077" controls playsinline preload="metadata"></video><a class="baixar" href="artes/02-sustentacao-qua-03-fev-1.mp4?v=1796883077" download>Baixar</a></figure></div>
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg2">Cinco peças, quatro dias de feriado, zero estresse.
+Jeans reto, camiseta branca, vestido leve, camisa de linho e tênis branco.
+Mala leve, cabeça leve. Salva pra montar a sua.</pre><button class="copiar" data-alvo="leg2">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="2"> Programado no Instagram</label>
+</article>
+<article class="post" id="p3">
+  <header>
+    <span class="num">03</span>
+    <div class="quando"><strong>sex 05.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Ainda dá tempo de levar essa palestra para o 8 de março</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg3">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg3">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="3"> Programado no Instagram</label>
+</article>
+<article class="post" id="p4">
+  <header>
+    <span class="num">04</span>
+    <div class="quando"><strong>seg 08.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Carnaval sem fantasia</h3>
+  <p class="notas">A segunda imagem é a capa do Reels.</p>
+  <div class="galeria varias"><figure><video src="artes/04-sustentacao-seg-08-fev-1.mp4?v=1796883077" controls playsinline preload="metadata"></video><a class="baixar" href="artes/04-sustentacao-seg-08-fev-1.mp4?v=1796883077" download>Baixar</a></figure><figure><img src="artes/04-sustentacao-seg-08-fev-2.png?v=1796883077" loading="lazy" alt=""><a class="baixar" href="artes/04-sustentacao-seg-08-fev-2.png?v=1796883077" download>Baixar</a></figure></div><p class="dica">2 arquivos, nesta ordem. Arraste para o lado.</p>
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg4">Look de Carnaval sem fantasia.
+Camiseta preta básica de gola alta, short jeans e rasteirinha. Vai pro bloco? Tênis, gloss e óculos, e você está pronta.
+E se o plano é ficar de boa, elegância também é descansar.</pre><button class="copiar" data-alvo="leg4">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="4"> Programado no Instagram</label>
+</article>
+<article class="post" id="p5">
+  <header>
+    <span class="num">05</span>
+    <div class="quando"><strong>qua 10.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Recomeço também é no corpo</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg5">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg5">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="5"> Programado no Instagram</label>
+</article>
+<article class="post" id="p6">
+  <header>
+    <span class="num">06</span>
+    <div class="quando"><strong>sex 12.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>O que me mantém de pé quando a semana pesa</h3>
+  <p class="notas">Mesmo vídeo do dia 25/12. Confirmar se repete ou se vem outro.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg6">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg6">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="6"> Programado no Instagram</label>
+</article>
+<article class="post" id="p7">
+  <header>
+    <span class="num">07</span>
+    <div class="quando"><strong>seg 15.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Seis detalhes que me vestem</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg7">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg7">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="7"> Programado no Instagram</label>
+</article>
+<article class="post" id="p8">
+  <header>
+    <span class="num">08</span>
+    <div class="quando"><strong>qua 17.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>A cor que me apaga e a cor que me acende</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg8">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg8">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="8"> Programado no Instagram</label>
+</article>
+<article class="post" id="p9">
+  <header>
+    <span class="num">09</span>
+    <div class="quando"><strong>sex 19.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Como eu preparo uma palestra</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg9">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg9">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="9"> Programado no Instagram</label>
+</article>
+<article class="post" id="p10">
+  <header>
+    <span class="num">10</span>
+    <div class="quando"><strong>seg 22.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>A semana começa por dentro</h3>
+  <p class="notas">A segunda imagem é a capa do Reels.</p>
+  <div class="galeria varias"><figure><video src="artes/10-sustentacao-seg-22-fev-1.mp4?v=1796883077" controls playsinline preload="metadata"></video><a class="baixar" href="artes/10-sustentacao-seg-22-fev-1.mp4?v=1796883077" download>Baixar</a></figure><figure><img src="artes/10-sustentacao-seg-22-fev-2.png?v=1796883077" loading="lazy" alt=""><a class="baixar" href="artes/10-sustentacao-seg-22-fev-2.png?v=1796883077" download>Baixar</a></figure></div><p class="dica">2 arquivos, nesta ordem. Arraste para o lado.</p>
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg10">Antes de escolher a minha roupa, eu escolho o que vou carregar por dentro.
+A roupa me prepara pra sala, mas a fé me prepara pra vida. Alguns minutos de silêncio e uma oração curta antes de tudo.
+Que a sua semana comece por dentro.</pre><button class="copiar" data-alvo="leg10">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="10"> Programado no Instagram</label>
+</article>
+<article class="post" id="p11">
+  <header>
+    <span class="num">11</span>
+    <div class="quando"><strong>qua 24.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>O que vai ter dentro do curso</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg11">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg11">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="11"> Programado no Instagram</label>
+</article>
+<article class="post" id="p12">
+  <header>
+    <span class="num">12</span>
+    <div class="quando"><strong>sex 26.fev</strong> às 19:00</div>
+    <span class="formato">Reels</span>
+  </header>
+  <h3>Making of</h3>
+  <p class="notas">Vídeo a caminho. Assim que ele chegar, a arte e a legenda entram aqui.</p>
+  
+  <div class="legenda"><p class="rot">Legenda</p><pre id="leg12">Legenda a caminho, junto com o vídeo.</pre><button class="copiar" data-alvo="leg12">Copiar legenda</button></div>
+  <label class="feito"><input type="checkbox" data-id="12"> Programado no Instagram</label>
+</article>
+<footer>VP Agência · Virada de Marca</footer>
+</main>
+<script>
+const CH='kit-camila-fae2027-02-01';
+let feito={};try{feito=JSON.parse(localStorage.getItem(CH)||'{}')}catch(e){}
+const caixas=[...document.querySelectorAll('.feito input')];
+function atualiza(){
+  let n=0;caixas.forEach(c=>{const ok=!!feito[c.dataset.id];c.checked=ok;
+    c.closest('.post').classList.toggle('pronto',ok);if(ok)n++});
+  document.getElementById('progresso').textContent=n+' de '+caixas.length+' programadas';
+}
+caixas.forEach(c=>c.addEventListener('change',()=>{feito[c.dataset.id]=c.checked;
+  try{localStorage.setItem(CH,JSON.stringify(feito))}catch(e){};atualiza()}));
+atualiza();
+document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',async()=>{
+  const t=document.getElementById(b.dataset.alvo).innerText;
+  try{await navigator.clipboard.writeText(t)}catch(e){
+    const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.alvo));
+    const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges()}
+  const o=b.textContent;b.textContent='Copiado';b.classList.add('ok');
+  setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1600);
+}));
+// Baixar no celular: o iPhone ignora o atributo download e só abre o player. Com o menu de compartilhar
+// aparece "Salvar vídeo"/"Salvar imagem", que vai direto para a galeria. Sem suporte, baixa o arquivo.
+document.querySelectorAll('.baixar').forEach(a=>a.addEventListener('click',async ev=>{
+  ev.preventDefault();const o=a.textContent;a.textContent='Preparando...';
+  try{
+    const r=await fetch(a.href);const bl=await r.blob();const nome=a.href.split('/').pop();
+    const f=new File([bl],nome,{type:bl.type||(nome.endsWith('.mp4')?'video/mp4':'image/png')});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){
+      a.textContent=o;await navigator.share({files:[f]});return}
+    const u=URL.createObjectURL(f);const t=document.createElement('a');t.href=u;t.download=nome;
+    document.body.appendChild(t);t.click();t.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  }catch(e){if(e&&e.name==='AbortError'){a.textContent=o;return}location.href=a.href}
+  a.textContent=o;
+}));
+</script></body></html>
